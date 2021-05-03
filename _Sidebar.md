@@ -1,6 +1,7 @@
 [[Home]]
 
-### Contents:
+### Contents
+
 [[Items (WIP)]]
 [[Blocks]]
 [[Recipes]]
