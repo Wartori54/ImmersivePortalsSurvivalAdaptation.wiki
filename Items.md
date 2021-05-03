@@ -40,4 +40,4 @@
 ## Portal Ingot
 ![](https://i.imgur.com/PZlJr8A.png)
 ### Info
-* Output of smelting [portal ore]()
+* Output of smelting [portal ore](https://github.com/Wartori54/ImmersivePortalsSurvivalAdaptation/wiki/Blocks#portal-ore)
