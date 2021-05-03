@@ -2,6 +2,5 @@
 
 ### Contents:
 [[Items (WIP)]]
-
 [[Blocks]]
 [[Recipes]]
