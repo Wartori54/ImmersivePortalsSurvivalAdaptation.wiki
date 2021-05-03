@@ -1,6 +1,6 @@
-[Home](https://github.com/Wartori54/ImmersivePortalsSurvivalAdaptation/wiki)
+[[Home]]
 
 ### Contents:
-#### Items (WIP)
-#### Blocks
-#### Recipes
+[[Items (WIP)]]
+[[Blocks]]
+[[Recipes]]
