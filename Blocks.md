@@ -10,7 +10,7 @@
 ![](https://i.imgur.com/Xk2TBoA.png)
 ### Info
 * Build two frames and light it (like portal helpers)
-* When used it transforms into [Used Portal Block]()
+* When used it transforms into [Used Portal Block](https://github.com/Wartori54/ImmersivePortalsSurvivalAdaptation/wiki/Blocks#used-portal-block)
 
 ## Used Portal Block
 ![](https://i.imgur.com/mrxK0y6.png)
