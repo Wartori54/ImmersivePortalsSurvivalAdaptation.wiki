@@ -33,7 +33,11 @@
 ![](https://i.imgur.com/mfuXumA.png)
 ### Info
 * This item is useless by itself
-* Add this item to a portal modificator to set the mode to "Rotate a portal" ([See recipes]())
+* Add this item to a portal modificator to set the mode to "Rotate a portal" ([[See recipes]])
 ### Data
 * Degrees (the angle to rotate a portal)
 
+## Portal Ingot
+![](https://i.imgur.com/PZlJr8A.png)
+### Info
+* Output of smelting [portal ore]()
