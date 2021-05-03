@@ -16,3 +16,7 @@
 * Width and Height (size of the portal)
 * Bifaced (whether the portal has has two faces)
 
+## Portal Modificator Delete (Add-on)
+![](https://i.imgur.com/DAP1TLR.png)
+### Info
+* Add this item to a portal modificator to set the mode to "Delete a portal"
