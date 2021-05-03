@@ -25,7 +25,7 @@
 ![](https://i.imgur.com/2BCL2EK.png)
 ### Info
 * This item is useless by itself
-* Add this item to a portal modificator to set the mode to "Move a portal" ([See recipes]())
+* Add this item to a portal modificator to set the mode to "Move a portal" (See [[Recipes (WIP)]])
 ### Data
 * Distance (the distance to move a portal)
 
@@ -33,7 +33,7 @@
 ![](https://i.imgur.com/mfuXumA.png)
 ### Info
 * This item is useless by itself
-* Add this item to a portal modificator to set the mode to "Rotate a portal" ([[See recipes]])
+* Add this item to a portal modificator to set the mode to "Rotate a portal" (See [[Recipes (WIP)]])
 ### Data
 * Degrees (the angle to rotate a portal)
 
