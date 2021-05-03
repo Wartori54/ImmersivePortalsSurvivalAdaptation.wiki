@@ -20,3 +20,10 @@
 ![](https://i.imgur.com/DAP1TLR.png)
 ### Info
 * Add this item to a portal modificator to set the mode to "Delete a portal"
+
+## Portal Modificator Distance Modifier
+![](https://i.imgur.com/2BCL2EK.png)
+### Info
+* Add this item to a portal modificator to set the mode to "Move a portal"
+### Data
+* Distance (the distance to move a portal)
