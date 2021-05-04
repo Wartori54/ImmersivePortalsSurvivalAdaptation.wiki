@@ -3,4 +3,4 @@
 ### Contents
 [[Items]]  
 [[Blocks]]  
-[[Recipes (WIP)]]  
+[[Recipes]]  
