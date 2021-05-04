@@ -15,4 +15,4 @@
 ## Used Portal Block
 ![](https://i.imgur.com/mrxK0y6.png)
 ### Info
-* Smelt to get 1 portal ore
+* Smelt to get 1 portal ingot
