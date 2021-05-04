@@ -7,7 +7,7 @@
 * Nothing
 * Move a portal (Moves the targeted portal and its back face, also adjusts the destination of the exit portal)
 * Rotate a portal (Rotates the targeted portal and its back face, also adjusts the rotation of the exit portal)
-* Delete a portal
+* Delete a portal (Deletes portals according to its configuration, shift-use to open menu)
 
 ## Portal Creator One-Way
 ![](https://i.imgur.com/KYpI1mN.png)
