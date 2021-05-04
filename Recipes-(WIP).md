@@ -24,3 +24,25 @@
 ## Portal Modificator Delete
 ![](https://i.imgur.com/Q0TKDx3.png)
 * Sword can be of any type
+
+## Portal Creator One Way
+![](https://i.imgur.com/8xIb8nh.png)
+
+# Recipies that change nbt
+## Portal Modificator (Set mode "Move"/ Increase distance)
+![](https://i.imgur.com/c2lpxPF.png)
+
+## Portal Modificator (Set mode "Rotate"/ Increase angle)
+![](https://i.imgur.com/sjIHeA5.png)
+
+## Portal Modificator (Set mode "Delete")
+![](https://i.imgur.com/Y45sdhu.png)
+
+## Invert distance of Portal Modificator Distance Modifier
+![](https://i.imgur.com/oOuqUYA.png)
+
+## Invert angle of Portal Modificator Rotation Modifier
+![](https://i.imgur.com/thz0DHm.png)
+
+## Make Portal Creator One Way bi-faced
+![](https://i.imgur.com/TQMK1bL.png)
