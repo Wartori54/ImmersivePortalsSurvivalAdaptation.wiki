@@ -3,4 +3,4 @@
 ## Contents
 * [Items](https://github.com/Wartori54/ImmersivePortalsSurvivalAdaptation/wiki/Items)
 * [[Blocks]]
-* [[Recipies]]
+* [[Recipes]]
