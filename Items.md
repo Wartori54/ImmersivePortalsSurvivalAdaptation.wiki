@@ -6,7 +6,7 @@
 ### Modes
 * Nothing
 * Move a portal (Moves the targeted portal and its back face, also adjusts the destination of the exit portal)
-* Rotate a portal
+* Rotate a portal (Rotates the targeted portal and its back face, also adjusts the rotation of the exit portal)
 * Delete a portal
 
 ## Portal Creator One-Way
