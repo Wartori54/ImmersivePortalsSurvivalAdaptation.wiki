@@ -28,6 +28,13 @@
 ## Portal Creator One Way
 ![](https://i.imgur.com/8xIb8nh.png)
 
+## Portal Ingot
+![](https://i.imgur.com/TviUiJF.png)
+![](https://i.imgur.com/aJLVXMu.png)
+
+## Portal Block
+![](https://i.imgur.com/XLEqsAj.png)
+
 # Recipies that change nbt
 ## Portal Modificator (Set mode "Move"/ Increase distance)
 ![](https://i.imgur.com/c2lpxPF.png)
