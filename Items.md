@@ -5,7 +5,7 @@
 
 ### Modes
 * Nothing
-* Move a portal
+* Move a portal (Moves the targeted portal and its back face, also adjusts the destination of the exit portal)
 * Rotate a portal
 * Delete a portal
 
