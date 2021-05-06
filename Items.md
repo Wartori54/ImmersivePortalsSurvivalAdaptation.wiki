@@ -16,12 +16,18 @@
 * Width and Height (size of the portal)
 * Bifaced (whether the portal has has two faces)
 
+## Portal Completer
+![](https://i.imgur.com/rE9saxT.png)
+### Info
+* Completes incomplete portals, shift-use to configure
+
 ## Portal Modificator Delete (Add-on)
 ![](https://i.imgur.com/DAP1TLR.png)
 ### Info
+* This item is useless by itself
 * Add this item to a portal modificator to set the mode to "Delete a portal"
 
-## Portal Modificator Distance Modifier
+## Portal Modificator Distance Modifier (Add-on)
 ![](https://i.imgur.com/2BCL2EK.png)
 ### Info
 * This item is useless by itself
@@ -29,7 +35,7 @@
 ### Data
 * Distance (the distance to move a portal)
 
-## Portal Modificator Rotation Modifier
+## Portal Modificator Rotation Modifier (Add-on)
 ![](https://i.imgur.com/mfuXumA.png)
 ### Info
 * This item is useless by itself
