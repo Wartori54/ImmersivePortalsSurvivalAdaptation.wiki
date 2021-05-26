@@ -43,6 +43,20 @@
 ### Data
 * Degrees (the angle to rotate a portal)
 
+## Portal Wrapping Zone
+![](https://i.imgur.com/9RUvofU.png)
+### Info
+* Link with Portal Wrapping Start and Portal Wrapping End and shift click to create a small wrapping box
+
+## Portal Claimer
+![](https://i.imgur.com/wAsrd5A.png)
+### Info
+* Use on a portal to make it so only you can access it
+
+## Portal Disclaimer
+![](https://i.imgur.com/JscyVZF.png)
+* Use on a claimed porta to make it accessible to everyone
+
 ## Portal Ingot
 ![](https://i.imgur.com/PZlJr8A.png)
 ### Info
