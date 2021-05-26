@@ -4,3 +4,4 @@
 * [Items](https://github.com/Wartori54/ImmersivePortalsSurvivalAdaptation/wiki/Items)
 * [[Blocks]]
 * [[Recipes]]
+* [[Miscellaneous]]
