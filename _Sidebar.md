@@ -4,3 +4,4 @@
 [[Items]]  
 [[Blocks]]  
 [[Recipes]]  
+[[Miscellaneous]]
