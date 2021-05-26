@@ -38,6 +38,18 @@
 ## Portal Block
 ![](https://i.imgur.com/XLEqsAj.png)
 
+## Wraping Zone Start
+![](https://i.imgur.com/iEFiX4M.png)
+
+## Wrapping Zone End
+![](https://i.imgur.com/cOGUvEv.png)
+
+## Portal Wrapping Zone (Mode IN)
+![](https://i.imgur.com/XvOGdyr.png)
+
+## Portal Wrapping Zone (Mode OUT)
+![](https://i.imgur.com/GFsTc2m.png)
+
 # Recipies that change nbt
 ## Portal Modificator (Set mode "Move"/ Increase distance)
 ![](https://i.imgur.com/c2lpxPF.png)
@@ -56,3 +68,8 @@
 
 ## Make Portal Creator One Way bi-faced
 ![](https://i.imgur.com/TQMK1bL.png)
+
+## Portal Wrapping Zone (Mode BOTH)
+![](https://i.imgur.com/LTifKCY.png)
+### Clarification
+* Combine one Portal Wrapping Zone of mode IN with another of mode OUT
