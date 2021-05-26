@@ -61,3 +61,8 @@
 ![](https://i.imgur.com/PZlJr8A.png)
 ### Info
 * Output of smelting [portal ore](https://github.com/Wartori54/ImmersivePortalsSurvivalAdaptation/wiki/Blocks#portal-ore)
+
+## Portal Bypass potion
+![](https://i.imgur.com/hoIAcGQ.png)
+### Info
+* When driken allows you to go throught portals without teleporting
