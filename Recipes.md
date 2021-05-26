@@ -73,3 +73,5 @@
 ![](https://i.imgur.com/LTifKCY.png)
 ### Clarification
 * Combine one Portal Wrapping Zone of mode IN with another of mode OUT
+
+# All smithing table recipies can be done in the crafting table
