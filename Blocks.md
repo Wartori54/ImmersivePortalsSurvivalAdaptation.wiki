@@ -16,3 +16,12 @@
 ![](https://i.imgur.com/mrxK0y6.png)
 ### Info
 * Smelt to get 1 portal ingot
+
+## Portal Wrapping Start
+![](https://i.imgur.com/Hnoh1Tw.png)
+### Info
+* Is the start of a wrapping zone
+
+### Portal Wrapping End
+![](https://i.imgur.com/a4s2HsG.png)
+* Is the end of a wrapping zone
